@@ -49,4 +49,28 @@ com.example.catatankuliah
 └── MainActivity.kt
 ```
 
-## 💾 Peny
+## 💾 Penyimpanan Data
+
+Aplikasi menggunakan dua jenis penyimpanan lokal:
+
+- **Room Database:** Menyimpan daftar catatan, judul, isi, ID, dan waktu pembuatan.
+- **DataStore Preferences:** Menyimpan nama pengguna dan preferensi tampilan isi catatan.
+
+## 🚀 Cara Menjalankan
+
+1. Clone atau download repository project.
+2. Buka project menggunakan Android Studio.
+3. Tunggu proses Gradle Sync selesai.
+4. Jalankan aplikasi melalui emulator Android atau perangkat fisik.
+5. Mulai membuat dan mengelola catatan kuliah.
+
+## 🎯 Tujuan Project
+
+Project ini dibuat untuk mempelajari pengembangan aplikasi Android menggunakan Kotlin, Jetpack Compose, pengelolaan state, arsitektur MVVM, serta penyimpanan data lokal menggunakan Room dan DataStore.
+
+---
+
+**Project:** Catatan Kuliah  
+**Platform:** Android  
+**Bahasa:** Kotlin  
+**UI Framework:** Jetpack Compose
